@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Portal | Chitkara University</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f5f2e9;color:#26352d}
+header{background:#244b3b;color:white;padding:18px 30px;display:flex;justify-content:space-between}
+header span{color:#f5bd75}
+nav{background:white;padding:15px}
+nav a{color:#315b48;text-decoration:none;margin:15px;font-weight:bold}
+nav a:hover{color:#d47b36}
+.container{max-width:1200px;margin:20px auto;padding:0 15px}
+.dashboard,.content-row{display:flex;gap:12px;align-items:stretch;margin-bottom:18px}
+.welcome,.card,section{background:white;padding:16px;border-radius:10px;border:1px solid #e5e0d5;min-width:0}
+.welcome{background:#e4ebdf;flex:1.5}
+.card{flex:1}
+.card h3{color:#315b48;margin-top:5px}
+.card h2{margin:10px 0}
+.content-row section{flex:1;margin:0}
+button{background:#315b48;color:white;border:0;padding:10px 14px;border-radius:5px;cursor:pointer}
+button:hover{background:#d47b36}
+.orange{background:#d47b36}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:9px 5px;border-bottom:1px solid #eee}
+th{background:#e4ebdf}
+input,select{width:100%;padding:9px;margin:6px 0 12px;border:1px solid #ccc;border-radius:5px}
+.feedback-row{display:flex;gap:12px;align-items:end}
+.feedback-row div{flex:1;min-width:0}
+.feedback-row button{margin-bottom:12px}
+.message{background:#e4ebdf;padding:10px}
+footer{background:#244b3b;color:white;text-align:center;padding:12px}
+@media(max-width:750px){
+.dashboard,.content-row{flex-wrap:wrap}
+.welcome,.card,.content-row section{flex:1 1 45%}
+.feedback-row{flex-wrap:wrap}
+.feedback-row div{flex:1 1 40%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>CHITKARA <span>STUDENT PORTAL</span></h2>
+<p>Welcome, Student!</p>
+</header>
+
+<nav>
+<a href="#home">Home</a><a href="#profile">Profile</a><a href="#courses">Courses</a><a href="#assignments">Assignments</a><a href="#feedback">Feedback</a>
+</nav>
+
+<main class="container">
+
+<div class="dashboard" id="home">
+<div class="welcome"><h1>Student Dashboard</h1><p>Manage your academics and college activities.</p><button onclick="alert('Welcome to Student Portal!')">Explore</button></div>
+<div class="card"><h3>Attendance</h3><h2>85%</h2><p>Overall</p></div>
+<div class="card"><h3>Courses</h3><h2>6</h2><p>Enrolled</p></div>
+<div class="card"><h3>Assignments</h3><h2>3</h2><p>Pending</p></div>
+</div>
+
+<div class="content-row">
+
+<section id="profile">
+<h2>Student Profile</h2>
+<p><b>Name:</b> Prince Shrivastva</p>
+<p><b>Department:</b> CSE</p>
+<p><b>Semester:</b> 1st</p>
+<p><b>University:</b> Chitkara University</p>
+<button>Edit Profile</button>
+</section>
+
+<section id="courses">
+<h2>My Courses</h2>
+<table>
+<tr><th>Course</th><th>Code</th><th>Status</th></tr>
+<tr><td>Web Technologies</td><td>WT101</td><td>Active</td></tr>
+<tr><td>Programming in C</td><td>CS102</td><td>Active</td></tr>
+<tr><td>Mathematics</td><td>MA103</td><td>Active</td></tr>
+</table>
+</section>
+
+<section id="assignments">
+<h2>Assignments</h2>
+<p>Web Technology</p><p><b>Due:</b> 20 Nov</p>
+<p>Programming in C</p><p><b>Due:</b> 23 Nov</p>
+<p>Mathematics</p><p><b>Due:</b> 25 Nov</p>
+<button class="orange">View All</button>
+</section>
+
+</div>
+
+<section id="feedback">
+<h2>Feedback Form</h2>
+<form onsubmit="alert('Thank you! Feedback submitted.');return false;">
+<div class="feedback-row">
+<div><label>Name:</label><input type="text" placeholder="Enter name" required></div>
+<div><label>Category:</label><select required><option value="">Select Category</option><option>Teaching</option><option>Courses</option><option>Infrastructure</option><option>Other</option></select></div>
+<div><label>Feedback:</label><input type="text" placeholder="Write feedback" required></div>
+<div><button type="submit">Submit</button></div>
+</div>
+</form>
+<p class="message">Your feedback helps us improve the student experience!</p>
+</section>
+
+</main>
+
+<footer><p>© 2026 Chitkara University | Student Portal</p></footer>
+
+</body>
+</html>
+

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors, Specificity & Inheritance | Prince Shrivastva</title>
+    <style>
+        /* Inheritance: font-family and color inherited by child elements */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #1e293b;
+            background-color: #eef2f6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* 1. Element Selector (Specificity: 0,0,1) */
+        h1 {
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+        p {
+            line-height: 1.6;
+        }
+
+        /* 2. Class Selector (Specificity: 0,1,0) */
+        .profile-container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 25px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        .badge {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e40af;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-right: 6px;
+        }
+
+        /* 3. ID Selector (Specificity: 1,0,0) - Overrides class & element selectors */
+        #student-banner {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            padding: 18px 22px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        #student-banner h1 {
+            color: #ffffff; /* Overrides element h1 rule */
+            margin-top: 0;
+        }
+
+        /* 4. Attribute Selectors */
+        a[target="_blank"] {
+            color: #b91c1c;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 1px dashed #b91c1c;
+        }
+        input[type="text"][readonly] {
+            background-color: #f1f5f9;
+            border: 1px solid #94a3b8;
+            padding: 6px 10px;
+            border-radius: 4px;
+            color: #334155;
+            font-weight: bold;
+        }
+
+        /* 5. Combined Selectors (Descendant, Child >, Adjacent Sibling +) */
+        .skills-section > h2 {
+            color: #0f766e;
+            border-bottom: 2px solid #ccfbf1;
+            padding-bottom: 4px;
+        }
+        .skills-section ul li {
+            margin: 6px 0;
+        }
+        h2 + p {
+            background-color: #f8fafc;
+            padding: 8px 12px;
+            border-left: 4px solid #0f766e;
+        }
+
+        /* Specificity Comparison Demo: Element (0,0,1) vs Class (0,1,0) vs ID (1,0,0) */
+        .spec-text {
+            color: #15803d; /* Class wins over element p */
+            font-weight: bold;
+        }
+        #highest-spec {
+            color: #7c2d12; /* ID wins over .spec-text class */
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <!-- ID Selector + Inherited white text color -->
+        <header id="student-banner">
+            <h1>Prince Shrivastva</h1>
+            <p style="margin: 0;">B.E. Computer Science &amp; Engineering | <strong>Chitkara University</strong></p>
+        </header>
+
+        <section class="skills-section">
+            <h2>Academic &amp; Technical Profile</h2>
+            <p>
+                Roll No.: <input type="text" value="2610990772" readonly> &nbsp;
+                University: <input type="text" value="Chitkara University" readonly>
+            </p>
+
+            <ul>
+                <li><strong>Core Languages:</strong> <span class="badge">HTML5</span> <span class="badge">CSS3</span> <span class="badge">C</span> <span class="badge">Python</span></li>
+                <li><strong>Course Code:</strong> 26CSE0106 (Introduction to Web Technologies)</li>
+                <li><strong>University Portal:</strong> <a href="https://www.chitkara.edu.in/" target="_blank">Chitkara University Official Website</a></li>
+            </ul>
+        </section>
+
+        <section class="skills-section">
+            <h2>CSS Specificity &amp; Inheritance Demonstration</h2>
+            <p class="spec-text" id="highest-spec">
+                This paragraph targets element (p), class (.spec-text), and ID (#highest-spec) simultaneously — the ID selector wins due to highest specificity (1,0,0), while font-family is inherited from body.
+            </p>
+        </section>
+    </div>
+</body>
+</html>

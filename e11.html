@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Methods | Chitkara University</title>
+
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style11.css">
+
+    <!-- Internal CSS -->
+    <style>
+        header {
+            background: linear-gradient(135deg, #991b1b, #dc2626);
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 15px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            letter-spacing: 1px;
+        }
+        #internal-box {
+            background-color: hsl(210, 60%, 96%);
+            border: 2px dashed #2563eb;
+            width: 85%;
+            margin: 20px auto;
+            padding: 18px 24px;
+            border-radius: 8px;
+        }
+        #internal-box h2 {
+            color: #1d4ed8;
+            font-family: Georgia, serif;
+            margin-top: 0;
+        }
+        .typo-demo {
+            line-height: 1.7;
+            word-spacing: 3px;
+            font-style: italic;
+            color: #334155;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CHITKARA UNIVERSITY</h1>
+        <p style="margin: 6px 0 0; font-size: 1.1em;">Department of Computer Science &amp; Engineering</p>
+    </header>
+
+    <!-- 1. Inline CSS Demonstration -->
+    <div style="width: 85%; margin: 20px auto; padding: 18px 24px; background-color: #fef3c7; border-left: 6px solid #d97706; border-radius: 8px;">
+        <h2 style="color: #b45309; margin-top: 0; font-size: 22px;">1. Inline CSS Styling</h2>
+        <p style="color: #78350f; line-height: 1.6; margin-bottom: 0;">
+            This section is styled directly using the HTML <strong>style</strong> attribute.
+            Student Name: <span style="background-color: #fde68a; padding: 2px 6px; font-weight: bold;">Prince Shrivastva</span>.
+        </p>
+    </div>
+
+    <!-- 2. Internal CSS Demonstration -->
+    <section id="internal-box">
+        <h2>2. Internal CSS Styling (ID &amp; Class Selectors)</h2>
+        <p class="typo-demo">
+            This block uses internal CSS inside the &lt;style&gt; tag with <strong>rem</strong>, <strong>em</strong>, and <strong>HSL</strong> color values, demonstrating line-height, word-spacing, and serif typography at Chitkara University.
+        </p>
+    </section>
+
+    <!-- 3. External CSS Demonstration -->
+    <section class="external-card">
+        <h3>3. External CSS Styling (style11.css)</h3>
+        <p>
+            This card is styled via an external stylesheet (<span class="highlight-text">style11.css</span>), showcasing uppercase text transformation, letter spacing, RGB colors, and responsive percentage widths.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Prince Shrivastva | Chitkara University, Punjab</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model Service Cards | Chitkara University</title>
+    <style>
+        /* Universal box-sizing border-box so padding & border stay inside fixed width/height */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 25px;
+            color: #1e293b;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        header h1 {
+            color: #1e3a8a;
+            margin: 0 0 6px;
+        }
+
+        .card-wrapper {
+            text-align: center;
+            max-width: 1020px;
+            margin: 0 auto;
+        }
+
+        /* CSS Box Model: width, height, padding, border, margin, background */
+        .service-card {
+            display: inline-block;
+            vertical-align: top;
+            width: 300px;
+            height: 290px;
+            margin: 14px;
+            padding: 22px;
+            border: 2px solid #cbd5e1;
+            border-top: 6px solid #2563eb;
+            border-radius: 10px;
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            text-align: left;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+        }
+
+        .service-card.featured {
+            border-top-color: #d97706;
+            background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e40af;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        .featured .tag {
+            background-color: #fef3c7;
+            color: #b45309;
+        }
+
+        .service-card h2 {
+            font-size: 19px;
+            margin: 6px 0 10px;
+            color: #0f172a;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #475569;
+            margin-bottom: 18px;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1e3a8a;
+            margin-bottom: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2563eb;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Chitkara University — Student Tech Services</h1>
+        <p>CSS Box Model Layout (Width, Height, Padding, Border, Margin &amp; <code>box-sizing: border-box</code>)</p>
+    </header>
+
+    <div class="card-wrapper">
+        <div class="service-card">
+            <span class="tag">WEB DEV</span>
+            <h2>Frontend Workshop</h2>
+            <p>Hands-on HTML5, CSS3, and responsive UI design training for CSE first-year students.</p>
+            <div class="price">Free for Students</div>
+            <a href="#" class="btn">Enroll Now</a>
+        </div>
+
+        <div class="service-card featured">
+            <span class="tag">POPULAR</span>
+            <h2>Cloud Lab Access</h2>
+            <p>24/7 virtual server sandbox and Git deployment access hosted by Chitkara University.</p>
+            <div class="price">Included in Sem 1</div>
+            <a href="#" class="btn" style="background-color:#d97706;">Activate Lab</a>
+        </div>
+
+        <div class="service-card">
+            <span class="tag">CODING CLUB</span>
+            <h2>Hackathon Pass</h2>
+            <p>Participate in inter-departmental coding sprints and project showcases on campus.</p>
+            <div class="price">Team Registration</div>
+            <a href="#" class="btn">Register Team</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Designed by <strong>Prince Shrivastva</strong> | Chitkara University, Punjab</p>
+    </footer>
+</body>
+</html>

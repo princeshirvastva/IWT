@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Chitkara University</title>
+</head>
+
+<body>
+
+    <header>
+        <h2 align="center">CHITKARA UNIVERSITY</h2>
+        <h3 align="center">STUDENT REGISTRATION FORM</h3>
+    </header>
+
+    <hr>
+
+    <form action="#" method="post">
+
+        <table cellpadding="5">
+
+            <tr>
+                <td><label for="name">Full Name:</label></td>
+                <td><input type="text" id="name" name="name"
+                           placeholder="Enter name" required></td>
+
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" id="email" name="email"
+                           placeholder="Enter email" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="password">Password:</label></td>
+                <td><input type="password" id="password"
+                           name="password" placeholder="Password" required></td>
+
+                <td><label for="phone">Mobile:</label></td>
+                <td><input type="tel" id="phone" name="phone"
+                           placeholder="Mobile number"></td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td colspan="3">
+                    <input type="radio" name="gender" value="Male"> Male
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="course">Course:</label></td>
+                <td>
+                    <select id="course" name="course">
+                        <option value="">Select Course</option>
+                        <option>B.Tech CSE</option>
+                        <option>B.Tech ECE</option>
+                        <option>BCA</option>
+                        <option>MBA</option>
+                    </select>
+                </td>
+
+                <td><label for="year">Year:</label></td>
+                <td>
+                    <select id="year" name="year">
+                        <option>1st Year</option>
+                        <option>2nd Year</option>
+                        <option>3rd Year</option>
+                        <option>4th Year</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Interests:</td>
+                <td colspan="3">
+                    <input type="checkbox" name="interest" value="Coding"> Coding
+                    <input type="checkbox" name="interest" value="Sports"> Sports
+                    <input type="checkbox" name="interest" value="Music"> Music
+                    <input type="checkbox" name="interest" value="Gaming"> Gaming
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="address">Address:</label></td>
+                <td colspan="3">
+                    <textarea id="address" name="address"
+                              rows="2" cols="40"
+                              placeholder="Enter your address"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="4" align="center">
+                    <button type="submit">Register</button>
+                    <button type="reset">Reset</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <hr>
+
+    <footer align="center">
+        <small>&copy; 2026 Chitkara University, Punjab</small>
+    </footer>
+
+</body>
+</html>
